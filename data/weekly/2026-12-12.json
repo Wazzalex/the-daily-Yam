@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-12",
+ "weekOf": "2026-12-07",
+ "generatedAt": "2026-12-12T00:12:51.347Z",
+ "greeting": "Good morning, Yamuna. Your weekend could hold a closer look at Renoir's Dance at the Moulin de la Galette and a dancer's journey home to Syria, both quietly moving in their own way.",
+ "picks": {
+  "literature": [
+   {
+    "itemId": "7c8d9355443e5bf5",
+    "mode": "listen",
+    "why": "A long, unhurried conversation about a 1992 novel of expatriates on Crete, well suited to a quiet drive and a fine way into Tillman's writing."
+   },
+   {
+    "itemId": "9ddde69e4441244f",
+    "mode": "listen",
+    "why": "A gentle, car-friendly half hour in which an author and a skilled interviewer talk about how a much-loved book came to be."
+   },
+   {
+    "itemId": "310cd2d3907ac62f",
+    "mode": "read",
+    "why": "A painter writing lyrically about her own life, set in Venice: exactly the meeting of painting and prose you love."
+   },
+   {
+    "itemId": "8ce84dd23308554e",
+    "mode": "read",
+    "why": "A noir set in the 1990s art world, with the Shelleys behind it: thriller, painting and literary history in one review."
+   }
+  ],
+  "art": [
+   {
+    "itemId": "a68fc20f4e1d043a",
+    "mode": "listen",
+    "why": "Poetry, painting and music meet in one conversation about paradise, with a novelist's Christmas novella to follow. Ideal for a drive."
+   },
+   {
+    "itemId": "5fb8a0884da17314",
+    "mode": "listen",
+    "why": "A painting full of dancers, explained by the National Gallery, and a lovely way to approach the Renoir exhibition if you are in London."
+   },
+   {
+    "itemId": "355d69974d56330a",
+    "mode": "read",
+    "why": "Dylan Thomas's bedroom, rebuilt in a museum: a charming piece on how rooms let us step inside a writer's world."
+   },
+   {
+    "itemId": "b27466686726fdba",
+    "mode": "read",
+    "why": "A literary exhibition that rediscovers under-celebrated classics alongside the Harlem Renaissance, a good source for your teaching and your shelves."
+   }
+  ],
+  "watch": [
+   {
+    "itemId": "02b72dc7403f9147",
+    "mode": "listen",
+    "why": "Poetic, lyrical documentary built from archive footage, and a way into Beirut's memory without needing to know the history first."
+   },
+   {
+    "itemId": "da6b7afc95ac835a",
+    "mode": "listen",
+    "why": "A lovely link between art and the people who live beside it, with Duchamp, Mondrian and Klein chosen by those who know the rooms best."
+   },
+   {
+    "itemId": "fc6bf82def1cda7c",
+    "mode": "read",
+    "why": "A human story told through dance, with a journey home at its heart, and a good fit for your love of strong characters."
+   },
+   {
+    "itemId": "a0f4a2af2b991895",
+    "mode": "read",
+    "why": "A pleasant way to find your next history-through-drama viewing, led by a historian who makes the past vivid on screen."
+   }
+  ],
+  "world": [
+   {
+    "itemId": "ffc7e9ff85c76cf0",
+    "mode": "listen",
+    "why": "A single, well-told life story that needs no background knowledge, moving from a Nepali village to the Gurkhas to the summit of Everest."
+   },
+   {
+    "itemId": "e3418f02b90e0ea1",
+    "mode": "listen",
+    "why": "A quietly transformative story with a river at its heart, and a young scholar's voice that should suit a long drive."
+   },
+   {
+    "itemId": "a0daaa8b0a63af87",
+    "mode": "read",
+    "why": "A first-person narrator at the edge of selfhood, and a philosopher's help in making sense of it: Aeon at its most literary."
+   },
+   {
+    "itemId": "473cf8457986bae8",
+    "mode": "read",
+    "why": "A Guardian Long Read you can hear read aloud in the car, with a very British story about birds, belonging and blame."
+   }
+  ]
+ },
+ "wordsSession": "2026-12-12",
+ "usage": {
+  "inputTokens": 51976,
+  "outputTokens": 34093,
+  "calls": 18
+ }
+}
