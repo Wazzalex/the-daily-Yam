@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-19",
+ "weekOf": "2026-12-14",
+ "generatedAt": "2026-12-19T09:30:06.403Z",
+ "greeting": "Good morning, Yamuna. This week's selection leans towards paintings that come alive on the page, and a podcast on the Pre-Raphaelites that may send you back to those luminous canvases with fresh eyes.",
+ "picks": {
+  "literature": [
+   {
+    "itemId": "e71ddcca5794c61c",
+    "mode": "listen",
+    "why": "Painters and poets in one secret brotherhood: a lively 50 minutes for a lover of links between paintings and writing, ideal for the drive."
+   },
+   {
+    "itemId": "872d1b2724725371",
+    "mode": "listen",
+    "why": "Two superb novelists talking about fiction and craft, a conversation made for listening at leisure."
+   },
+   {
+    "itemId": "dee92d590b8d503a",
+    "mode": "read",
+    "why": "John Berger joined looking at paintings with writing, so this essay is close to your heart."
+   },
+   {
+    "itemId": "83eff6e03507a130",
+    "mode": "read",
+    "why": "Unreliable narrators and a Franklin expedition aftermath: gothic, historical and richly voiced, with a thriller's pull."
+   }
+  ],
+  "art": [
+   {
+    "itemId": "a3f324ee7f8590b3",
+    "mode": "listen",
+    "why": "A short, well-told story of how one painting's hidden earlier version changed its meaning, which is just the sort of storytelling you enjoy."
+   },
+   {
+    "itemId": "a5d2e426c80252c5",
+    "mode": "listen",
+    "why": "A substantial listen for the car, with a Vermeer debate and a new museum opening, and no need to have followed the news."
+   },
+   {
+    "itemId": "0979c33e8bb839e1",
+    "mode": "read",
+    "why": "Two writers talking about Monet's Water Lilies: painting and literature meeting exactly where you like them to."
+   },
+   {
+    "itemId": "cbd888ff2ea18e81",
+    "mode": "read",
+    "why": "Audio rather than reading, and a quiet winter with Monet is a lovely thing to have on in the car."
+   }
+  ],
+  "watch": [
+   {
+    "itemId": "1530599557628d05",
+    "mode": "listen",
+    "why": "Woolf's Mrs Dalloway turned into dance, with Osipova and Bracewell: literature, music and movement together, and free to watch whenever you have a quiet hour."
+   },
+   {
+    "itemId": "40a86609f3925238",
+    "mode": "listen",
+    "why": "A book that changed its author's life: Gomorra as reportage with the force of a thriller, and a story about what writing can cost."
+   },
+   {
+    "itemId": "a580e25ee389036d",
+    "mode": "read",
+    "why": "A dark, character-led mystery, which is just your kind of thriller, and Netflix is where you will find it."
+   },
+   {
+    "itemId": "1e66611f7bbe3743",
+    "mode": "read",
+    "why": "A year of the arts in one sitting, with Van Eyck sitting beside Stevie Wonder: a pleasant way to catch up on culture."
+   }
+  ],
+  "world": [
+   {
+    "itemId": "ffc7e9ff85c76cf0",
+    "mode": "listen",
+    "why": "A single, superbly human story with a mountain-village childhood and an extraordinary character at its heart, perfect for a drive."
+   },
+   {
+    "itemId": "53b051f4e2a16fb0",
+    "mode": "listen",
+    "why": "A warm, unhurried portrait of a curious mind, with her love of music woven through. Good company for a longer journey."
+   },
+   {
+    "itemId": "2a44c2e8c04d6723",
+    "mode": "read",
+    "why": "A story of belief and its strange tenacity, told through real voices, with the pull of a good psychological thriller."
+   },
+   {
+    "itemId": "ae6871939718a7bf",
+    "mode": "read",
+    "why": "History quietly put right: a good-news story about whose names get remembered, and who was written out of the record."
+   }
+  ]
+ },
+ "wordsSession": "2026-12-19",
+ "usage": {
+  "inputTokens": 51919,
+  "outputTokens": 33208,
+  "calls": 18
+ }
+}

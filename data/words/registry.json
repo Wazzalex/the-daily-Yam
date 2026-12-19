@@ -32,32 +32,32 @@
  "whooping cough": {
   "term": "whooping cough",
   "firstSeen": "2026-11-18",
-  "lastReviewed": "2026-11-18",
-  "times": 1
+  "lastReviewed": "2026-12-19",
+  "times": 2
  },
  "deadheading": {
   "term": "to deadhead",
   "firstSeen": "2026-11-18",
-  "lastReviewed": "2026-11-18",
-  "times": 1
+  "lastReviewed": "2026-12-19",
+  "times": 2
  },
  "bottom of it": {
   "term": "to get to the bottom of something",
   "firstSeen": "2026-11-18",
-  "lastReviewed": "2026-11-18",
-  "times": 1
+  "lastReviewed": "2026-12-19",
+  "times": 2
  },
  "fast forward": {
   "term": "to fast forward",
   "firstSeen": "2026-11-18",
-  "lastReviewed": "2026-11-18",
-  "times": 1
+  "lastReviewed": "2026-12-19",
+  "times": 2
  },
  "right on cue": {
   "term": "right on cue",
   "firstSeen": "2026-11-18",
-  "lastReviewed": "2026-11-18",
-  "times": 1
+  "lastReviewed": "2026-12-19",
+  "times": 2
  },
  "next to no time": {
   "term": "next to no time",
@@ -447,6 +447,96 @@
   "term": "an ECG",
   "firstSeen": "2026-12-12",
   "lastReviewed": "2026-12-12",
+  "times": 1
+ },
+ "bottomless coffee": {
+  "term": "bottomless coffee",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "fully fledged": {
+  "term": "fully-fledged",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "i ll bring up the rear": {
+  "term": "to bring up the rear",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "hampering": {
+  "term": "to hamper",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "gossip prejudice the word on the street": {
+  "term": "the word on the street",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "egg timer": {
+  "term": "an hourglass",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "be worth a shot": {
+  "term": "to be worth a shot",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "wears her heart on her sleeve": {
+  "term": "to wear one's heart on one's sleeve",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "criss crossing": {
+  "term": "to criss-cross",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "all season tyres": {
+  "term": "an all-season tyre",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "it is too steep a price we cannot afford it": {
+  "term": "steep",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "battre des ailes her eyes fluttered open": {
+  "term": "to flutter",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "town is in the grip of a severe winter storm": {
+  "term": "in the grip of",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "tongue in cheek ironic": {
+  "term": "tongue-in-cheek",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
+  "times": 1
+ },
+ "wood pellet stove burner": {
+  "term": "a wood pellet stove",
+  "firstSeen": "2026-12-19",
+  "lastReviewed": "2026-12-19",
   "times": 1
  }
 }
