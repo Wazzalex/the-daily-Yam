@@ -1,0 +1,538 @@
+{
+ "date": "2026-12-23",
+ "generatedAt": "2026-12-23T10:36:48.412Z",
+ "script": "Good morning, Yamuna, and happy Wednesday, the twenty-third of December. The schools have surely wound down, so I hope you have a slightly slower cup of something warm in your hand. I've gathered a few things that might keep you company, some for the car, some for the sofa.\n\nLet me start with a novel. On Open Book on Radio 4, which went out yesterday, the debut novelist Nicole Nelson talks about her book, Family Language. Her protagonist is a linguist, and the conversation moves through motherhood and the pressures of academic life, two things that don't always sit easily together. It ends with a book recommendation, as the programme usually does. It's only twelve minutes, so it fits neatly into a short drive, and I suspect you'll enjoy hearing how a writer builds a narrator out of someone who spends her life thinking about words.\n\nSpeaking of the inner life on the page, there's an essay on Literary Hub called Bringing the Mind to Life, about Mrs Dalloway on screen. It looks at the challenge of adapting Virginia Woolf's novel for film, when so much of its power lives inside the characters' heads, in that flowing, interior style. It's a good question to turn over: how do you show a thought, a memory, a mood, without simply having someone narrate it? You may find yourself casting and recasting it in your mind, and perhaps there's a classroom conversation in it for January.\n\nNow a little closer to home. The Musée de Grenoble has published a library selection to go with its exhibition, Anne Truitt, Libérer la couleur. The museum's librarians have chosen books on the American artist, to be read alongside the show. If you're already planning a visit, or just want to feel that the museum is doing a bit of your thinking for you, it's a lovely way in, and a reminder that looking at a painting and reading about it can feed one another.\n\nIf your taste runs to dance, as I know it does, the Guardian's critics have picked the best theatre, comedy and dance of the year. Among the highlights are the return of Pina Bausch and Ian McKellen's Lear. It's a pleasure to read through, a sort of memory of the year's stage, and it might give you a few ideas for what to look out for, or what to hope turns up on a screen near you.\n\nAnd finally, something for a longer drive, or a walk, if the weather allows. On the BBC World Service's The Documentary, today's episode is called Seeing the world through animal eyes, and it runs for twenty-three minutes. It follows volunteers who try to experience life as otters, earthworms, salmon, deer and kestrels, in order to see environmental change from the animals' point of view. It's an unusual experiment in imagination, and in a way it's about narrators too: whose eyes we borrow, and what we notice once we do.\n\nAnd one good thing before you go. Reasons to be Cheerful describes how Bogotá's San Felipe neighbourhood made a dangerous junction safer for pedestrians using nothing grander than paint and plants.\n\nHave a gentle, bright day, Yamuna, and I'll be back with you tomorrow.",
+ "words": 538,
+ "teaser": "A linguist heroine, Mrs Dalloway's mind, and a day as an earthworm",
+ "itemIds": [
+  "39093d087b8b36eb",
+  "364585b9a04c02a4",
+  "5cf07808ae1fb37d",
+  "08d4d474ccc91ce2",
+  "cf8944248039bf3f",
+  "13076004b80366c3"
+ ],
+ "newCandidates": 39,
+ "sources": [
+  {
+   "category": "art",
+   "name": "BBC Radio 4 — Front Row",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 2000,
+   "kept": 2,
+   "ms": 887
+  },
+  {
+   "category": "art",
+   "name": "Beaux Arts Magazine",
+   "type": "rss",
+   "ok": true,
+   "fetched": 12,
+   "kept": 10,
+   "ms": 1423
+  },
+  {
+   "category": "art",
+   "name": "Grandes expositions à Paris (actualité)",
+   "type": "news",
+   "ok": true,
+   "fetched": 41,
+   "kept": 24,
+   "ms": 733
+  },
+  {
+   "category": "art",
+   "name": "Great Art Explained — YouTube",
+   "type": "youtube",
+   "ok": true,
+   "fetched": 15,
+   "kept": 0,
+   "ms": 272
+  },
+  {
+   "category": "art",
+   "name": "Hyperallergic",
+   "type": "rss",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "ms": 104,
+   "error": "HTTP 404"
+  },
+  {
+   "category": "art",
+   "name": "Musée de Grenoble — expositions",
+   "type": "page",
+   "ok": true,
+   "fetched": 5,
+   "kept": 5,
+   "ms": 9089,
+   "note": "page: 1219 chars, 16 links"
+  },
+  {
+   "category": "art",
+   "name": "Talk Art",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 14,
+   "kept": 0,
+   "ms": 155
+  },
+  {
+   "category": "art",
+   "name": "The Guardian — Art and design",
+   "type": "rss",
+   "ok": true,
+   "fetched": 23,
+   "kept": 3,
+   "ms": 179
+  },
+  {
+   "category": "art",
+   "name": "The National Gallery — YouTube",
+   "type": "youtube",
+   "ok": true,
+   "fetched": 15,
+   "kept": 4,
+   "ms": 56
+  },
+  {
+   "category": "art",
+   "name": "The Week in Art (The Art Newspaper)",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 404,
+   "kept": 1,
+   "ms": 136
+  },
+  {
+   "category": "good",
+   "name": "Good News Network",
+   "type": "rss",
+   "ok": true,
+   "fetched": 50,
+   "kept": 12,
+   "ms": 184
+  },
+  {
+   "category": "good",
+   "name": "Positive News (actualité)",
+   "type": "news",
+   "ok": true,
+   "fetched": 4,
+   "kept": 2,
+   "ms": 172
+  },
+  {
+   "category": "good",
+   "name": "Reasons to be Cheerful",
+   "type": "rss",
+   "ok": true,
+   "fetched": 10,
+   "kept": 1,
+   "ms": 671
+  },
+  {
+   "category": "good",
+   "name": "The Optimist Daily",
+   "type": "rss",
+   "ok": true,
+   "fetched": 10,
+   "kept": 4,
+   "ms": 600
+  },
+  {
+   "category": "literature",
+   "name": "Backlisted",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 281,
+   "kept": 0,
+   "ms": 623
+  },
+  {
+   "category": "literature",
+   "name": "BBC Radio 4 — Bookclub",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 356,
+   "kept": 0,
+   "ms": 412
+  },
+  {
+   "category": "literature",
+   "name": "BBC Radio 4 — In Our Time",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 1132,
+   "kept": 2,
+   "ms": 1077
+  },
+  {
+   "category": "literature",
+   "name": "BBC Radio 4 — Open Book",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 113,
+   "kept": 2,
+   "ms": 183
+  },
+  {
+   "category": "literature",
+   "name": "BBC Radio 4 — This Cultural Life",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 170,
+   "kept": 1,
+   "ms": 335
+  },
+  {
+   "category": "literature",
+   "name": "BBC World Service — World Book Club",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 113,
+   "kept": 2,
+   "ms": 251
+  },
+  {
+   "category": "literature",
+   "name": "Booker Prize news",
+   "type": "news",
+   "ok": true,
+   "fetched": 45,
+   "kept": 33,
+   "ms": 606
+  },
+  {
+   "category": "literature",
+   "name": "Literary Hub",
+   "type": "rss",
+   "ok": true,
+   "fetched": 10,
+   "kept": 10,
+   "ms": 566
+  },
+  {
+   "category": "literature",
+   "name": "London Review of Books",
+   "type": "rss",
+   "ok": true,
+   "fetched": 26,
+   "kept": 0,
+   "ms": 651
+  },
+  {
+   "category": "literature",
+   "name": "London Review of Books — Podcast",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 742,
+   "kept": 1,
+   "ms": 544
+  },
+  {
+   "category": "literature",
+   "name": "Slightly Foxed",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 61,
+   "kept": 0,
+   "ms": 315
+  },
+  {
+   "category": "literature",
+   "name": "The Guardian — Books",
+   "type": "rss",
+   "ok": true,
+   "fetched": 29,
+   "kept": 7,
+   "ms": 57
+  },
+  {
+   "category": "literature",
+   "name": "The Guardian Books Podcast",
+   "type": "podcast",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "ms": 163,
+   "error": "HTTP 403"
+  },
+  {
+   "category": "literature",
+   "name": "The New York Times — Books",
+   "type": "rss",
+   "ok": true,
+   "fetched": 34,
+   "kept": 11,
+   "ms": 303
+  },
+  {
+   "category": "literature",
+   "name": "The New Yorker — Books",
+   "type": "rss",
+   "ok": true,
+   "fetched": 10,
+   "kept": 0,
+   "ms": 190
+  },
+  {
+   "category": "literature",
+   "name": "The New Yorker — Fiction",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 239,
+   "kept": 1,
+   "ms": 182
+  },
+  {
+   "category": "literature",
+   "name": "The Paris Review — The Daily",
+   "type": "rss",
+   "ok": true,
+   "fetched": 10,
+   "kept": 0,
+   "ms": 216
+  },
+  {
+   "category": "watch",
+   "name": "Arte — documentaires et séries (actualité)",
+   "type": "news",
+   "ok": true,
+   "fetched": 54,
+   "kept": 36,
+   "ms": 364
+  },
+  {
+   "category": "watch",
+   "name": "ARTE Concert — YouTube",
+   "type": "youtube",
+   "ok": true,
+   "fetched": 15,
+   "kept": 15,
+   "ms": 94
+  },
+  {
+   "category": "watch",
+   "name": "BBC — Entertainment and arts",
+   "type": "rss",
+   "ok": true,
+   "fetched": 22,
+   "kept": 18,
+   "ms": 247
+  },
+  {
+   "category": "watch",
+   "name": "BBC Radio 3 — Music Matters",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 148,
+   "kept": 0,
+   "ms": 545
+  },
+  {
+   "category": "watch",
+   "name": "Classical music documentaries (actualité)",
+   "type": "news",
+   "ok": true,
+   "fetched": 7,
+   "kept": 6,
+   "ms": 271
+  },
+  {
+   "category": "watch",
+   "name": "Dance documentaries (actualité)",
+   "type": "news",
+   "ok": true,
+   "fetched": 50,
+   "kept": 36,
+   "ms": 390
+  },
+  {
+   "category": "watch",
+   "name": "New thriller series (actualité)",
+   "type": "news",
+   "ok": true,
+   "fetched": 56,
+   "kept": 38,
+   "ms": 391
+  },
+  {
+   "category": "watch",
+   "name": "Radio Times",
+   "type": "rss",
+   "ok": true,
+   "fetched": 30,
+   "kept": 27,
+   "ms": 161
+  },
+  {
+   "category": "watch",
+   "name": "Royal Ballet and Opera — YouTube",
+   "type": "youtube",
+   "ok": true,
+   "fetched": 15,
+   "kept": 7,
+   "ms": 112
+  },
+  {
+   "category": "watch",
+   "name": "The Guardian — Classical music and opera",
+   "type": "rss",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "ms": 13,
+   "error": "HTTP 403"
+  },
+  {
+   "category": "watch",
+   "name": "The Guardian — Dance",
+   "type": "rss",
+   "ok": true,
+   "fetched": 20,
+   "kept": 2,
+   "ms": 549
+  },
+  {
+   "category": "watch",
+   "name": "The Guardian — TV and radio",
+   "type": "rss",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "ms": 15,
+   "error": "HTTP 403"
+  },
+  {
+   "category": "watch",
+   "name": "The Rest Is Entertainment",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 346,
+   "kept": 3,
+   "ms": 414
+  },
+  {
+   "category": "watch",
+   "name": "What's on Netflix",
+   "type": "rss",
+   "ok": true,
+   "fetched": 50,
+   "kept": 14,
+   "ms": 933
+  },
+  {
+   "category": "world",
+   "name": "Aeon",
+   "type": "rss",
+   "ok": true,
+   "fetched": 20,
+   "kept": 3,
+   "ms": 643
+  },
+  {
+   "category": "world",
+   "name": "BBC — The Global Story",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 720,
+   "kept": 5,
+   "ms": 1126
+  },
+  {
+   "category": "world",
+   "name": "BBC News — Long reads and features",
+   "type": "rss",
+   "ok": true,
+   "fetched": 17,
+   "kept": 0,
+   "ms": 518
+  },
+  {
+   "category": "world",
+   "name": "BBC Radio 4 — Desert Island Discs",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 2000,
+   "kept": 1,
+   "ms": 2140
+  },
+  {
+   "category": "world",
+   "name": "BBC Radio 4 — From Our Own Correspondent",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 1271,
+   "kept": 1,
+   "ms": 1742
+  },
+  {
+   "category": "world",
+   "name": "BBC Radio 4 — Start the Week",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 670,
+   "kept": 1,
+   "ms": 988
+  },
+  {
+   "category": "world",
+   "name": "BBC World Service — The Documentary",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 2000,
+   "kept": 10,
+   "ms": 1501
+  },
+  {
+   "category": "world",
+   "name": "The Economist — The Intelligence",
+   "type": "podcast",
+   "ok": true,
+   "fetched": 2093,
+   "kept": 5,
+   "ms": 845
+  },
+  {
+   "category": "world",
+   "name": "The Guardian — The Audio Long Read",
+   "type": "podcast",
+   "ok": false,
+   "fetched": 0,
+   "kept": 0,
+   "ms": 12,
+   "error": "HTTP 403"
+  },
+  {
+   "category": "world",
+   "name": "The Guardian — The Long Read",
+   "type": "rss",
+   "ok": true,
+   "fetched": 20,
+   "kept": 1,
+   "ms": 890
+  },
+  {
+   "category": "world",
+   "name": "The Guardian — UK",
+   "type": "rss",
+   "ok": true,
+   "fetched": 45,
+   "kept": 30,
+   "ms": 632
+  }
+ ],
+ "audio": {
+  "url": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/2026-12-23/daily-marin-f7cb6c74ac.mp3",
+  "voice": "marin",
+  "seconds": 215
+ },
+ "usage": {
+  "inputTokens": 33788,
+  "outputTokens": 22758,
+  "calls": 12
+ }
+}
