@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-26",
+ "weekOf": "2026-12-21",
+ "generatedAt": "2026-12-26T10:25:42.036Z",
+ "greeting": "Good morning, Yamuna. This weekend you might enjoy the Rossetti masterpiece a museum long mistook for a copy, or Edmund de Waal on what it takes to become an artist.",
+ "picks": {
+  "literature": [
+   {
+    "itemId": "6f2e8cf9c6bfb7b2",
+    "mode": "listen",
+    "why": "Poetry, winter and Victorian music in one programme: Rossetti's 'Goblin Market' and 'In the Bleak Midwinter' suit the week, and it's Radio 4 for the car."
+   },
+   {
+    "itemId": "872d1b2724725371",
+    "mode": "listen",
+    "why": "Two novelists celebrated for their characters, talking freely for an hour. It is an unhurried listen for a long drive."
+   },
+   {
+    "itemId": "70e08e5488584e90",
+    "mode": "read",
+    "why": "It links craft, poetry and a life half-lived, and it reads like the kind of beautifully made book you love."
+   },
+   {
+    "itemId": "83eff6e03507a130",
+    "mode": "read",
+    "why": "Unreliable narrators and the lost Franklin expedition give you a gothic story that also teaches some history, and the reviewer calls it a delight."
+   }
+  ],
+  "art": [
+   {
+    "itemId": "c614122f32d6d72c",
+    "mode": "listen",
+    "why": "A brief, tender Christmas watch in which gesture alone tells a story, which is just how a reader of characters looks at paintings."
+   },
+   {
+    "itemId": "5ff0c12f412e7c92",
+    "mode": "listen",
+    "why": "Fresh today, and a lovely question for a lover of lyrical prose: why does snow so often feel like a story already?"
+   },
+   {
+    "itemId": "3632e61be3696b0e",
+    "mode": "read",
+    "why": "The author of The Hare with Amber Eyes is a writer-artist you will enjoy, and this is a light, funny holiday-week conversation."
+   },
+   {
+    "itemId": "de886d4efe76a5a9",
+    "mode": "read",
+    "why": "Van Eyck's faces are practically characters in search of a novel, and this is a once-only gathering in London."
+   }
+  ],
+  "watch": [
+   {
+    "itemId": "1530599557628d05",
+    "mode": "listen",
+    "why": "A filmed ballet drawn from Mrs Dalloway: Woolf's poetic prose turned into dance, free to watch, and made for an English literature teacher."
+   },
+   {
+    "itemId": "924cb67c25f862f2",
+    "mode": "listen",
+    "why": "An ARTE portrait of a great choreographer, with archives and intimate testimony: exactly the dance documentary you enjoy."
+   },
+   {
+    "itemId": "5e4ebaada66145e1",
+    "mode": "read",
+    "why": "A moving, well-told story of art carrying on through hardship, and a ballet built on Shchedryk, in time for Christmas."
+   },
+   {
+    "itemId": "b7c14061e08d87bb",
+    "mode": "read",
+    "why": "A gentle, human story of a mother's poems turned to music, to end the year on a warm note."
+   }
+  ],
+  "world": [
+   {
+    "itemId": "d2f8be8210106a6c",
+    "mode": "listen",
+    "why": "A composer's life told through the music he loves, from Philip Glass records to his own luminous work: ideal for a long drive."
+   },
+   {
+    "itemId": "a07a1a686e6d413a",
+    "mode": "listen",
+    "why": "A story built entirely from sound, following a blind recordist into the Peruvian forest. It is made for listening rather than reading."
+   },
+   {
+    "itemId": "a271ad8469b8e63d",
+    "mode": "read",
+    "why": "A painting, a quiet mistake and a happy correction: a pre-Raphaelite story to brighten the week, and one to mention to your pupils."
+   },
+   {
+    "itemId": "32751e5ec16d2274",
+    "mode": "read",
+    "why": "Persian poetry and improvised piano on a wild coast: a short, lyrical portrait of ageing that suits your love of beautiful language."
+   }
+  ]
+ },
+ "wordsSession": "2026-12-26",
+ "usage": {
+  "inputTokens": 43947,
+  "outputTokens": 29571,
+  "calls": 17
+ }
+}
