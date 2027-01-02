@@ -1,0 +1,327 @@
+{
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T10:42:29.116Z",
+ "entries": [
+  {
+   "key": "titbits",
+   "term": "a titbit",
+   "lang": "en",
+   "theme": "FOOD & beverages",
+   "note": "Titbits = morsels of food",
+   "definition": "A small, tasty morsel of food (un petit morceau de nourriture), or a small, interesting piece of gossip or news.",
+   "example": "Maman always puts out a few titbits for the children before dinner when we visit Grenoble.",
+   "pronunciation": "/ˈtɪt.bɪt/",
+   "usage": "British spelling; American 'tidbit'",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-00-marin-6b731c4a34.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-00-marin-c2a76936e6.mp3"
+   }
+  },
+  {
+   "key": "mouldy",
+   "term": "mouldy",
+   "lang": "en",
+   "theme": "FOOD & beverages",
+   "note": "Roquefort and Bleu Basque are my favourite mouldy cheeses",
+   "definition": "Covered with mould, a fuzzy growth that appears on old food or damp things; for cheeses like Roquefort, the mould is deliberate and gives their flavour.",
+   "example": "Roquefort and Bleu Basque are my favourite mouldy cheeses, though Ella refuses to even try them.",
+   "pronunciation": "/ˈməʊl.di/",
+   "usage": "British spelling; American 'moldy'",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-01-marin-9554114e7a.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-01-marin-76ab9948a9.mp3"
+   }
+  },
+  {
+   "key": "pier",
+   "term": "a pier",
+   "lang": "en",
+   "theme": "At the sea side",
+   "note": "the pier",
+   "definition": "A long platform built on posts that stretches out from the shore over the sea, used for walking, fishing or boarding boats.",
+   "example": "On Sunday we walked to the end of the pier and watched the fishermen.",
+   "pronunciation": "/pɪə/",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-02-marin-b321ac9455.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-02-marin-99f37df426.mp3"
+   }
+  },
+  {
+   "key": "chucking it down",
+   "term": "to chuck it down",
+   "lang": "en",
+   "theme": "The weather",
+   "note": "It’s chucking it down today!",
+   "definition": "To rain very heavily.",
+   "example": "It's chucking it down today, so we'll be taking the tram to school instead of walking.",
+   "pronunciation": "/tʃʌk ɪt daʊn/",
+   "usage": "informal, British",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-03-marin-56b5163fcb.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-03-marin-fbc9897902.mp3"
+   }
+  },
+  {
+   "key": "no slacking",
+   "term": "No slacking!",
+   "lang": "en",
+   "theme": "Efficiency & work + at work + with students",
+   "note": "No slacking! (= do your job well! Keep busy!)",
+   "definition": "An order to work properly and keep busy, without being lazy or careless (slack means not putting in enough effort).",
+   "example": "Come on, everyone, no slacking! We have only ten minutes left to finish the exercise.",
+   "pronunciation": "/nəʊ ˈslæk.ɪŋ/",
+   "usage": "informal, imperative",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-04-marin-5fb47f27b2.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-04-marin-86b440927c.mp3"
+   }
+  },
+  {
+   "key": "stick mindless facts",
+   "term": "to stick",
+   "lang": "en",
+   "theme": "Efficiency & work + at work + with students",
+   "note": "I don’t want you to stick mindless facts and quotes / to stick the lesson",
+   "definition": "To memorise something so that it remains in the mind; here, to learn facts and quotes by rote without real understanding.",
+   "example": "I don't want you to stick mindless facts and quotes; I want you to understand the lesson.",
+   "pronunciation": "/stɪk/",
+   "usage": "informal",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-05-marin-7e3b47bb63.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-05-marin-e5f186c192.mp3"
+   }
+  },
+  {
+   "key": "stitch in the side",
+   "term": "a stitch",
+   "lang": "en",
+   "theme": "Daily life at La Novelle’s",
+   "note": "Ella got a stitch in the side as we ran fast to the meeting point",
+   "definition": "A sudden sharp pain in the side of the body, usually caused by running or exercising hard (un point de côté).",
+   "example": "Ella got a stitch in the side as we ran fast to the meeting point.",
+   "pronunciation": "/stɪtʃ/",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-06-marin-0ba6e00274.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-06-marin-d91c359630.mp3"
+   }
+  },
+  {
+   "key": "first cousins once removed",
+   "term": "a first cousin once removed",
+   "lang": "en",
+   "theme": "Daily life at La Novelle’s",
+   "note": "Élise or Aloïsia are my first cousins once removed = cousin.e issu.e de germain / petit cousin.e",
+   "definition": "The child of your first cousin, or a first cousin of one of your parents (cousin issu de germain, petit cousin).",
+   "example": "Élise and Aloïsia are my first cousins once removed, and we see them every summer.",
+   "pronunciation": "/ə fɜːst ˈkʌz.ən wʌns rɪˈmuːvd/",
+   "usage": "family terms",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-07-marin-6be3850fe6.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-07-marin-19aa8f7a4e.mp3"
+   }
+  },
+  {
+   "key": "tuck the edges of sheets",
+   "term": "to tuck in",
+   "lang": "en",
+   "theme": "Daily life at La Novelle’s",
+   "note": "to tuck the edges of sheets or to tuck the blankets",
+   "definition": "To push the edges of sheets or blankets under a mattress so that they stay neat and firmly in place.",
+   "example": "Every morning Auryn helps me tuck the edges of the sheets and the blankets under the mattress.",
+   "pronunciation": "/tʌk/",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-08-marin-04a206b8e8.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-08-marin-9999ecec6e.mp3"
+   }
+  },
+  {
+   "key": "gobbledygook",
+   "term": "gobbledygook",
+   "lang": "en",
+   "theme": "Funny words",
+   "note": "Ella started to gobbledygook (dire du charabia)",
+   "definition": "Language that is confusing or meaningless, especially complicated official jargon (du charabia).",
+   "example": "Ella started speaking gobbledygook, and we couldn't stop laughing at her invented words.",
+   "pronunciation": "/ˈɡɒb.əl.di.ɡʊk/",
+   "usage": "informal, humorous",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-09-marin-3ed9ff303c.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-09-marin-d4bace56c9.mp3"
+   }
+  },
+  {
+   "key": "market value",
+   "term": "market value",
+   "lang": "en",
+   "theme": "Transports, drive and movements",
+   "note": "Before selling your car, check its market value online.",
+   "definition": "The price that something would currently fetch if it were sold on the open market.",
+   "example": "Before selling your car, check its market value online.",
+   "pronunciation": "/ˈmɑːkɪt ˈvæljuː/",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-10-marin-05e9989f9f.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-10-marin-bc02239c6b.mp3"
+   }
+  },
+  {
+   "key": "entry level parent",
+   "term": "wayward",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "She’s an entry-level parent in the series and cannot control her wayward teenage daughter (rebelle)",
+   "definition": "Difficult to control because of doing what one wants and refusing to follow rules or advice (rebelle).",
+   "example": "She's an entry-level parent in the series and cannot control her wayward teenage daughter.",
+   "pronunciation": "/ˈweɪwəd/",
+   "usage": "slightly formal",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-11-marin-cf85e219d9.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-11-marin-a2479dae2b.mp3"
+   }
+  },
+  {
+   "key": "know sb inside out",
+   "term": "to know someone inside out",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "to know sb inside out",
+   "definition": "To know a person or a subject extremely well, in every detail.",
+   "example": "After years of teaching the same group, I know my students inside out.",
+   "pronunciation": "/tə nəʊ ˈsʌmwʌn ˌɪnsaɪd ˈaʊt/",
+   "usage": "idiom, informal",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-12-marin-d1c8ee16b6.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-12-marin-4252018b44.mp3"
+   }
+  },
+  {
+   "key": "i snagged my stocking tights on a bramble",
+   "term": "to snag",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "I snagged my stocking/ tights on a bramble",
+   "definition": "To catch and tear something, especially clothing, on a sharp or rough object (accrocher).",
+   "example": "I snagged my tights on a bramble while walking in the woods above Grenoble.",
+   "pronunciation": "/snæɡ/",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-13-marin-f720f0679f.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-13-marin-a39631caef.mp3"
+   }
+  },
+  {
+   "key": "i was out like a light last night",
+   "term": "to be out like a light",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "I was out like a light last night",
+   "definition": "To fall asleep almost instantly and sleep very deeply.",
+   "example": "I was out like a light last night.",
+   "pronunciation": "/tə biː ˈaʊt laɪk ə ˈlaɪt/",
+   "usage": "idiom, informal",
+   "review": false,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-14-marin-a8a25d54c3.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-14-marin-426af2bcd0.mp3"
+   }
+  },
+  {
+   "key": "brass band",
+   "term": "a brass band",
+   "lang": "en",
+   "theme": "Daily life at La Novelle’s",
+   "note": "She couldn’t help dancing as soon as the brass band started playing",
+   "definition": "A group of musicians who play brass instruments such as trumpets, trombones and tubas, often with percussion.",
+   "example": "She couldn't help dancing as soon as the brass band started playing.",
+   "pronunciation": "/ə ˌbrɑːs ˈbænd/",
+   "review": true,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-15-marin-4b0b47f9a4.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-15-marin-d423ffa228.mp3"
+   }
+  },
+  {
+   "key": "flabbergasted",
+   "term": "flabbergasted",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "Expressing SURPRISE or DISBELIEF I thought that you, of all people, would believe me; I can’t, for the life of me, understand what he sees in her; We were flabbergasted when we saw how much the repair cost",
+   "definition": "Extremely surprised, so much so that one is almost speechless.",
+   "example": "We were flabbergasted when we saw how much the repair cost.",
+   "pronunciation": "/ˈflæbəɡɑːstɪd/",
+   "usage": "informal",
+   "review": true,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-16-marin-cddf5489f4.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-16-marin-660911621c.mp3"
+   }
+  },
+  {
+   "key": "we ve stopped for cheeky macdonald",
+   "term": "cheeky",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "We’ve stopped for cheeky MacDonald",
+   "definition": "Of a treat such as a quick fast-food meal, enjoyed on impulse and slightly naughty.",
+   "example": "We've stopped for a cheeky McDonald's on the drive back from the mountains.",
+   "pronunciation": "/ˈtʃiːki/",
+   "usage": "informal, British",
+   "review": true,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-17-marin-b6f136340a.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-17-marin-6aff0b850e.mp3"
+   }
+  },
+  {
+   "key": "paint stripper decapant",
+   "term": "paint stripper",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "Paint stripper = décapant",
+   "definition": "A chemical product used to remove old paint or varnish from a surface (décapant).",
+   "example": "Papa used paint stripper to take the old varnish off the wooden shutters.",
+   "pronunciation": "/ˈpeɪnt ˌstrɪpə/",
+   "review": true,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-18-marin-9efcc18c1e.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-18-marin-e9f121e9d5.mp3"
+   }
+  },
+  {
+   "key": "we re working on the chicken coop especially on the pop hole door",
+   "term": "a pop hole",
+   "lang": "en",
+   "theme": "Words in a jumble",
+   "note": "We’re working on the chicken coop, especially on the pop hole (door)",
+   "definition": "A small door or opening in a chicken coop that lets the hens go in and out.",
+   "example": "We're working on the chicken coop, especially on the pop hole.",
+   "pronunciation": "/ə ˈpɒp həʊl/",
+   "usage": "poultry keeping, British",
+   "review": true,
+   "audio": {
+    "term": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/term-19-marin-d767624a41.mp3",
+    "example": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/example-19-marin-9345850f88.mp3"
+   }
+  }
+ ],
+ "docEntries": 850,
+ "newEntries": 15,
+ "source": "snapshot",
+ "drill": {
+  "url": "https://qba9bhednq6g7f85.public.blob.vercel-storage.com/audio/words/2027-01-02/drill-00-marin-f24e474990.mp3",
+  "voice": "marin",
+  "seconds": 285
+ }
+}

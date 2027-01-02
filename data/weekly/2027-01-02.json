@@ -1,0 +1,102 @@
+{
+ "date": "2027-01-02",
+ "weekOf": "2026-12-28",
+ "generatedAt": "2027-01-02T10:40:13.261Z",
+ "greeting": "Good morning, Yamuna. Two things could shape your weekend: the true story behind Millais's Ophelia, now staged in Paris, and Bleak House decoded in a new exhibition.",
+ "picks": {
+  "literature": [
+   {
+    "itemId": "f37e18b946095672",
+    "mode": "listen",
+    "why": "A Gothic novel told through diaries and letters is a joy for a literature teacher, and 49 minutes suits a drive."
+   },
+   {
+    "itemId": "40a86f107e35c7d4",
+    "mode": "listen",
+    "why": "A short story read aloud by a fellow writer, then talked through with an editor, is fiction made for listening."
+   },
+   {
+    "itemId": "70e08e5488584e90",
+    "mode": "read",
+    "why": "A potter's apprenticeship set beside a grandmother's unfinished life as a lyric poet: the craft of making, and a link between art and poetry."
+   },
+   {
+    "itemId": "26e412772256eb00",
+    "mode": "read",
+    "why": "You like a narrator with a voice, and this review promises a strongly drawn, unforgettable one, with a darkly funny edge."
+   }
+  ],
+  "art": [
+   {
+    "itemId": "354c591ebaf36dc3",
+    "mode": "listen",
+    "why": "A full Front Row special on Monet in the centenary of his death, with critics who can make his restless looking feel alive on a drive."
+   },
+   {
+    "itemId": "5ff0c12f412e7c92",
+    "mode": "listen",
+    "why": "A short, gentle piece on a snowy painting, ideal for a quiet moment, and it sits close to how you like art and feeling to meet."
+   },
+   {
+    "itemId": "7ddaab4c65efbcf5",
+    "mode": "read",
+    "why": "Millais's Ophelia is where painting and literature meet, and here a real woman's troubled story sits behind the image."
+   },
+   {
+    "itemId": "bb4cdcef5f8af27a",
+    "mode": "read",
+    "why": "A novelist telling tales of her great-grandfather's Dada nights: a writer's voice, a vivid character and a fine link between art and storytelling."
+   }
+  ],
+  "watch": [
+   {
+    "itemId": "924cb67c25f862f2",
+    "mode": "listen",
+    "why": "A dance documentary that pairs Ailey's choreography with intimate testimony, and it is just the kind of portrait you love, on Arte."
+   },
+   {
+    "itemId": "4623931b9709363b",
+    "mode": "listen",
+    "why": "A literary story for the teacher in you: how a great American novel was made, and what it says about America today."
+   },
+   {
+    "itemId": "feb37a44910b7986",
+    "mode": "read",
+    "why": "A full documentary you can watch in English, about a dancer whose fame hid a paradox, on Arte."
+   },
+   {
+    "itemId": "6652847b8a83ff80",
+    "mode": "read",
+    "why": "A thriller with real substance: a global hit with a near-perfect critics' score, and a good way to begin the year on Netflix."
+   }
+  ],
+  "world": [
+   {
+    "itemId": "663e3cf8c74ee811",
+    "mode": "listen",
+    "why": "A Cold War story with the pull of a thriller, told in a closed world Yamuna will not know, and perfect for a drive."
+   },
+   {
+    "itemId": "12d7e79b64a9c8f0",
+    "mode": "listen",
+    "why": "A gentle, encouraging listen with an artist at its heart, and Everlyn Nicodemus's story may send Yamuna looking at her paintings."
+   },
+   {
+    "itemId": "26e9fadec9eda1ea",
+    "mode": "read",
+    "why": "Dickens, a novel that teaches history, and a writer working through personal tragedy: this sits squarely in Yamuna's literary world."
+   },
+   {
+    "itemId": "c008f663db128db6",
+    "mode": "read",
+    "why": "For a lover of precise language, here is a single sentence of 52 words and the history that hung on its wording."
+   }
+  ]
+ },
+ "wordsSession": "2027-01-02",
+ "usage": {
+  "inputTokens": 45477,
+  "outputTokens": 27340,
+  "calls": 17
+ }
+}
